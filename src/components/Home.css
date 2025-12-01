@@ -1,0 +1,63 @@
+.about-text {
+  font-size: 48px;   
+  font-weight: bold; 
+  text-align: center; 
+  padding-top: 100px;
+}
+
+.overlay-content {
+  position: absolute;
+  top: 50%;              
+  left: 50%;            
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 1;
+}
+
+.overlay-content h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.overlay-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.overlay-content .btn {
+  font-size: 18px;
+  padding: 10px 20px;
+}
+.about-description {
+  margin: 20px auto;
+  max-width: 700px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.bottom-banner {
+  width: 100%;            
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  z-index: 10;
+  margin-top: 80px
+}
+
+.bottom-banner .footer-links a {
+  color: #ddd;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.bottom-banner .footer-links a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
